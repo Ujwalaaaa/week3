@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cat World Animation</title>
+
+    <style>
+
+        body {
+            background-color: #c57777;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: #8b5e5e;
+        }
+
+        .container {
+            background-color: #ffe0e0;
+            padding: 30px;
+            margin: 30px;
+            border-radius: 15px;
+        }
+
+        /* Button Transition */
+        button {
+            background-color: #ff5073;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #6d6875;
+        }
+
+        /* Cat Animation */
+        .cat {
+            font-size: 60px;
+            display: inline-block;
+
+            animation: rotate 2s linear infinite;
+        }
+
+        /* Keyframes */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1> Welcome to Cat World </h1>
+
+    <div class="container">
+
+        <h2>1. CSS Transition</h2>
+
+        <p>hover the mouse below</p>
+
+        <button>Explore Cats </button>
+
+    </div>
+
+    <div class="container">
+
+        <h2>2. CSS Animation</h2>
+
+        <p> cat rotate continuously</p>
+
+        <div class="cat">cat</div>
+
+    </div>
+
+</body>
+</html>
