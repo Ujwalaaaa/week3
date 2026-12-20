@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cat World - Positioning</title>
+
+    <style>
+        body {
+            background-color: #fff5f5;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        /* Fixed Header */
+        header {
+            background-color: #b5838d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        /* Give space below fixed header */
+        .container {
+            margin-top: 110px;
+            padding: 20px;
+        }
+
+        /* Static Position */
+        .static-box {
+            background-color: #e5989b;
+            padding: 15px;
+            margin: 10px;
+            position: static;
+        }
+
+        /* Relative Position */
+        .relative-box {
+            background-color: #b5838d;
+            color: white;
+            padding: 15px;
+            margin: 10px;
+            position: relative;
+            top: 10px;
+            left: 20px;
+        }
+
+        /* Absolute Position */
+        .parent {
+            background-color: #ffe0e0;
+            border: 2px solid #d5a0dc;
+            height: 150px;
+            position: relative;
+            margin: 20px 10px;
+        }
+
+        .absolute-box {
+            background-color: #6d6875;
+            color: white;
+            padding: 10px;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        /* Float Image */
+        .cat-image {
+            width: 120px;
+            height: 120px;
+            float: left;
+            margin-right: 15px;
+        }
+
+        .float-section {
+            background-color: #ffe0e0;
+            padding: 15px;
+            margin: 20px 10px;
+            overflow: auto;
+        }
+
+        /* Two Column Layout */
+        .layout {
+            position: relative;
+            background-color: white;
+            min-height: 200px;
+            margin: 20px 10px;
+        }
+
+        .sidebar {
+            background-color: #b5838d;
+            color: white;
+            width: 150px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        .content {
+            background-color: #ffe0e0;
+            margin-left: 150px;
+            padding: 20px;
+            min-height: 160px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Cat World</h1>
+        <p>Welcome to the Cat World!</p>
+    </header>
+
+    <div class="container">
+
+        <h2>1. Positioning Examples</h2>
+
+        <div class="static-box">
+            Static Position
+        </div>
+
+        <div class="relative-box">
+            Relative Position
+        </div>
+
+        <div class="parent">
+            <p>Parent Container (Relative)</p>
+
+            <div class="absolute-box">
+                Absolute Box
+            </div>
+        </div>
+
+        <h2>2. Float Example</h2>
+
+        <div class="float-section">
+
+            <img
+                class="cat-image"
+                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=300"
+                alt="Cute Cat">
+
+            <p>
+                Cats are cute and playful animals.
+                They enjoy sleeping, playing and exploring
+                their surroundings. Cats are also curious
+                and independent pets. They love spending
+                time with their owners.
+            </p>
+
+        </div>
+
+        <h2>3. Two Column Layout</h2>
+
+        <div class="layout">
+
+            <div class="sidebar">
+                <h3>Sidebar</h3>
+                <p>Home</p>
+                <p>Gallery</p>
+                <p>About</p>
+            </div>
+
+            <div class="content">
+                <h3>Cat Information</h3>
+                <p>
+                    Welcome to Cat World!
+                    Here you can learn about different
+                    cats, their habits and their behaviour.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
